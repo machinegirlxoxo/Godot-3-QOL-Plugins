@@ -1,0 +1,18 @@
+[general]
+
+singleton=false
+load_once=true
+symbol_prefix="godot_"
+reloadable=false
+
+[entry]
+
+X11.64="res://addons/LevelBuilder/vegetation/bin/libvegetation.linux.x86_64.so"
+Server.64="res://addons/LevelBuilder/vegetation/bin/libvegetation.linux.x86_64.so"
+Windows.64="res://addons/LevelBuilder/vegetation/bin/libvegetation.windows.x86_64.dll"
+
+[dependencies]
+
+X11.64=[  ]
+Server.64=[  ]
+Windows.64=[  ]
